@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Launcher -->
+    <color name="ic_launcher_background">#1B5E20</color>
+
+    <!-- Light theme colors -->
+    <color name="md_light_primary">#1B5E20</color>
+    <color name="md_light_onPrimary">#FFFFFF</color>
+    <color name="md_light_primaryContainer">#A5D6A7</color>
+    <color name="md_light_onPrimaryContainer">#002204</color>
+    <color name="md_light_secondary">#00695C</color>
+    <color name="md_light_surface">#FAFAFA</color>
+    <color name="md_light_onSurface">#1C1C1C</color>
+    <color name="md_light_surfaceVariant">#F5F5F5</color>
+    <color name="md_light_onSurfaceVariant">#666666</color>
+    <color name="md_light_outline">#E0E0E0</color>
+
+    <!-- Dark theme colors -->
+    <color name="md_dark_primary">#81C784</color>
+    <color name="md_dark_onPrimary">#003909</color>
+    <color name="md_dark_primaryContainer">#005313</color>
+    <color name="md_dark_onPrimaryContainer">#A5D6A7</color>
+    <color name="md_dark_secondary">#80CBC4</color>
+    <color name="md_dark_surface">#121212</color>
+    <color name="md_dark_onSurface">#E0E0E0</color>
+    <color name="md_dark_surfaceVariant">#1E1E1E</color>
+    <color name="md_dark_onSurfaceVariant">#AAAAAA</color>
+    <color name="md_dark_outline">#333333</color>
+
+    <!-- Semantic colors (used in layouts) -->
+    <color name="permission_banner_bg">#FFF3E0</color>
+    <color name="permission_text_color">#E65100</color>
+    <color name="permission_explanation_color">#666666</color>
+    <color name="header_bg">@color/md_light_primary</color>
+    <color name="header_text_color">#FFFFFF</color>
+    <color name="header_count_color">#C8E6C9</color>
+    <color name="search_bg">#FFFFFF</color>
+    <color name="search_hint_color">#AAAAAA</color>
+    <color name="search_icon_tint">#999999</color>
+    <color name="sender_name_color">@color/md_light_primary</color>
+    <color name="timestamp_color">#999999</color>
+    <color name="message_text_color">#333333</color>
+    <color name="empty_state_color">#999999</color>
+    <color name="card_bg">#FFFFFF</color>
+    <color name="card_border">#E8F5E9</color>
+    <color name="divider_color">@color/md_light_outline</color>
+
+    <!-- Dark semantic overrides -->
+    <color name="permission_banner_bg_dark">#2C1B00</color>
+    <color name="permission_text_color_dark">#FFB74D</color>
+    <color name="permission_explanation_color_dark">#AAAAAA</color>
+    <color name="header_bg_dark">#1B3A1D</color>
+    <color name="search_bg_dark">#1E1E1E</color>
+    <color name="sender_name_color_dark">#81C784</color>
+    <color name="message_text_color_dark">#E0E0E0</color>
+    <color name="card_bg_dark">#1E1E1E</color>
+    <color name="card_border_dark">#2E4A30</color>
+</resources>

@@ -1,0 +1,47 @@
+com.notificationarchive.app-annotation-experimental-1.4.1-0 C:\Users\USER\.gradle\caches\8.10\transforms\0effd5a2a1712ddfb981d4d8b1bc00ca\transformed\annotation-experimental-1.4.1\res
+com.notificationarchive.app-tracing-1.2.0-1 C:\Users\USER\.gradle\caches\8.10\transforms\11001fabe3002d1b95f5bdb06db9650f\transformed\tracing-1.2.0\res
+com.notificationarchive.app-sqlite-2.4.0-2 C:\Users\USER\.gradle\caches\8.10\transforms\19c566bc378bd76f31fe7ee4b12d1370\transformed\sqlite-2.4.0\res
+com.notificationarchive.app-paging-runtime-3.3.5-3 C:\Users\USER\.gradle\caches\8.10\transforms\1e3cecfbea044d522719936db0dc3d46\transformed\paging-runtime-3.3.5\res
+com.notificationarchive.app-drawerlayout-1.1.1-4 C:\Users\USER\.gradle\caches\8.10\transforms\25b678dad8b66617e8228af842c44b96\transformed\drawerlayout-1.1.1\res
+com.notificationarchive.app-lifecycle-viewmodel-release-5 C:\Users\USER\.gradle\caches\8.10\transforms\2a0d25fda6b221379904ef4ca42cc166\transformed\lifecycle-viewmodel-release\res
+com.notificationarchive.app-lifecycle-livedata-core-ktx-2.8.7-6 C:\Users\USER\.gradle\caches\8.10\transforms\34ada38f867ce0f0d9bfcc25c425d08f\transformed\lifecycle-livedata-core-ktx-2.8.7\res
+com.notificationarchive.app-appcompat-resources-1.7.0-7 C:\Users\USER\.gradle\caches\8.10\transforms\3cc60fbac9d2e10c8ec307b0eaf7dad1\transformed\appcompat-resources-1.7.0\res
+com.notificationarchive.app-sqlite-framework-2.4.0-8 C:\Users\USER\.gradle\caches\8.10\transforms\3d7e2ac1aecda275bc239999929d5bbc\transformed\sqlite-framework-2.4.0\res
+com.notificationarchive.app-core-1.15.0-9 C:\Users\USER\.gradle\caches\8.10\transforms\40b065a18f329a2ab3d8c49c52fba67a\transformed\core-1.15.0\res
+com.notificationarchive.app-viewpager2-1.1.0-beta02-10 C:\Users\USER\.gradle\caches\8.10\transforms\43e7c8dcd50daa96011c979a4b8d0033\transformed\viewpager2-1.1.0-beta02\res
+com.notificationarchive.app-lifecycle-livedata-core-2.8.7-11 C:\Users\USER\.gradle\caches\8.10\transforms\494dddef99955ee83ed13f46cf483622\transformed\lifecycle-livedata-core-2.8.7\res
+com.notificationarchive.app-constraintlayout-2.0.1-12 C:\Users\USER\.gradle\caches\8.10\transforms\4c2c48eae98977ad2d5c51d7702204c2\transformed\constraintlayout-2.0.1\res
+com.notificationarchive.app-startup-runtime-1.1.1-13 C:\Users\USER\.gradle\caches\8.10\transforms\4d712d9e21170598824ec4b5c7393782\transformed\startup-runtime-1.1.1\res
+com.notificationarchive.app-emoji2-views-helper-1.3.0-14 C:\Users\USER\.gradle\caches\8.10\transforms\5a20378db6b40cf23e5d77a5742fa814\transformed\emoji2-views-helper-1.3.0\res
+com.notificationarchive.app-room-ktx-2.6.1-15 C:\Users\USER\.gradle\caches\8.10\transforms\65337580f6d265f3d461c39566afa268\transformed\room-ktx-2.6.1\res
+com.notificationarchive.app-material-1.12.0-16 C:\Users\USER\.gradle\caches\8.10\transforms\708ca75e0d382e64569ab8e1b9201b58\transformed\material-1.12.0\res
+com.notificationarchive.app-customview-poolingcontainer-1.0.0-17 C:\Users\USER\.gradle\caches\8.10\transforms\770f1d0b342d0ecc1c07622b24a8fcc8\transformed\customview-poolingcontainer-1.0.0\res
+com.notificationarchive.app-lifecycle-process-2.8.7-18 C:\Users\USER\.gradle\caches\8.10\transforms\7bed0d2d7fa40e33b1c2f2707fe467f5\transformed\lifecycle-process-2.8.7\res
+com.notificationarchive.app-savedstate-1.2.1-19 C:\Users\USER\.gradle\caches\8.10\transforms\882c24b76b365e75521d6128c9e44f47\transformed\savedstate-1.2.1\res
+com.notificationarchive.app-core-runtime-2.2.0-20 C:\Users\USER\.gradle\caches\8.10\transforms\88bdb766ce9f993a93b884de642ea049\transformed\core-runtime-2.2.0\res
+com.notificationarchive.app-lifecycle-viewmodel-ktx-2.8.7-21 C:\Users\USER\.gradle\caches\8.10\transforms\8a1ca3a79e64951f7912dc46bab38619\transformed\lifecycle-viewmodel-ktx-2.8.7\res
+com.notificationarchive.app-transition-1.5.0-22 C:\Users\USER\.gradle\caches\8.10\transforms\992eda2ebc11cda8feda5b10a786bc5a\transformed\transition-1.5.0\res
+com.notificationarchive.app-lifecycle-viewmodel-savedstate-2.8.7-23 C:\Users\USER\.gradle\caches\8.10\transforms\99c7be19b2bd956b89bc3e1b4dfd4ed3\transformed\lifecycle-viewmodel-savedstate-2.8.7\res
+com.notificationarchive.app-coordinatorlayout-1.1.0-24 C:\Users\USER\.gradle\caches\8.10\transforms\9f56255d3f4e047fc72c5a03848f126d\transformed\coordinatorlayout-1.1.0\res
+com.notificationarchive.app-profileinstaller-1.3.1-25 C:\Users\USER\.gradle\caches\8.10\transforms\b766280363c2c766d9d9c7b1c23c519c\transformed\profileinstaller-1.3.1\res
+com.notificationarchive.app-cardview-1.0.0-26 C:\Users\USER\.gradle\caches\8.10\transforms\ba4ac04d45a64eda8043bda3444cab89\transformed\cardview-1.0.0\res
+com.notificationarchive.app-room-runtime-2.6.1-27 C:\Users\USER\.gradle\caches\8.10\transforms\bedbe40e004405bdc4dbc49959bdf439\transformed\room-runtime-2.6.1\res
+com.notificationarchive.app-core-ktx-1.15.0-28 C:\Users\USER\.gradle\caches\8.10\transforms\c7921589a0b45a03bd9082028988f217\transformed\core-ktx-1.15.0\res
+com.notificationarchive.app-lifecycle-livedata-ktx-2.8.7-29 C:\Users\USER\.gradle\caches\8.10\transforms\cb868a38986709a38a6eafacaf0554d3\transformed\lifecycle-livedata-ktx-2.8.7\res
+com.notificationarchive.app-lifecycle-livedata-2.8.7-30 C:\Users\USER\.gradle\caches\8.10\transforms\cfae503bbf803a60cc44b24aeb259108\transformed\lifecycle-livedata-2.8.7\res
+com.notificationarchive.app-activity-1.8.0-31 C:\Users\USER\.gradle\caches\8.10\transforms\d1eddcbf17ac14772f6819991e68d64a\transformed\activity-1.8.0\res
+com.notificationarchive.app-emoji2-1.3.0-32 C:\Users\USER\.gradle\caches\8.10\transforms\d37165f402ec74f7005f670e666d740d\transformed\emoji2-1.3.0\res
+com.notificationarchive.app-fragment-1.5.4-33 C:\Users\USER\.gradle\caches\8.10\transforms\d4b61914ea58493bb1b37d2b4388087e\transformed\fragment-1.5.4\res
+com.notificationarchive.app-paging-common-release-34 C:\Users\USER\.gradle\caches\8.10\transforms\d5c81805e6a1f1ce4711cd8d97b87702\transformed\paging-common-release\res
+com.notificationarchive.app-lifecycle-runtime-ktx-release-35 C:\Users\USER\.gradle\caches\8.10\transforms\d9c07d4e55f8fe01743cfc365aa841e0\transformed\lifecycle-runtime-ktx-release\res
+com.notificationarchive.app-recyclerview-1.3.2-36 C:\Users\USER\.gradle\caches\8.10\transforms\dd80eb528da9a923882b4ba77cac1c3b\transformed\recyclerview-1.3.2\res
+com.notificationarchive.app-lifecycle-runtime-release-37 C:\Users\USER\.gradle\caches\8.10\transforms\ef4c7bced1b3b8031b729ad3f4661ff0\transformed\lifecycle-runtime-release\res
+com.notificationarchive.app-room-paging-2.6.1-38 C:\Users\USER\.gradle\caches\8.10\transforms\f360219023036d891fc54f86b4dc5db9\transformed\room-paging-2.6.1\res
+com.notificationarchive.app-appcompat-1.7.0-39 C:\Users\USER\.gradle\caches\8.10\transforms\f86ef2852945d65caf3e37fa5570579e\transformed\appcompat-1.7.0\res
+com.notificationarchive.app-pngs-40 D:\project\android\Notification Save\app\build\generated\res\pngs\debug
+com.notificationarchive.app-resValues-41 D:\project\android\Notification Save\app\build\generated\res\resValues\debug
+com.notificationarchive.app-packageDebugResources-42 D:\project\android\Notification Save\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.notificationarchive.app-packageDebugResources-43 D:\project\android\Notification Save\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.notificationarchive.app-debug-44 D:\project\android\Notification Save\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.notificationarchive.app-debug-45 D:\project\android\Notification Save\app\src\debug\res
+com.notificationarchive.app-main-46 D:\project\android\Notification Save\app\src\main\res

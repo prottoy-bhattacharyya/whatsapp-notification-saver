@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark mode semantic color overrides -->
+    <color name="permission_banner_bg">@color/permission_banner_bg_dark</color>
+    <color name="permission_text_color">@color/permission_text_color_dark</color>
+    <color name="permission_explanation_color">@color/permission_explanation_color_dark</color>
+    <color name="header_bg">@color/header_bg_dark</color>
+    <color name="header_text_color">@color/md_dark_onSurface</color>
+    <color name="header_count_color">@color/md_dark_onPrimaryContainer</color>
+    <color name="search_bg">@color/search_bg_dark</color>
+    <color name="search_hint_color">@color/md_dark_onSurfaceVariant</color>
+    <color name="search_icon_tint">@color/md_dark_onSurfaceVariant</color>
+    <color name="sender_name_color">@color/sender_name_color_dark</color>
+    <color name="timestamp_color">@color/md_dark_onSurfaceVariant</color>
+    <color name="message_text_color">@color/message_text_color_dark</color>
+    <color name="empty_state_color">@color/md_dark_onSurfaceVariant</color>
+    <color name="card_bg">@color/card_bg_dark</color>
+    <color name="card_border">@color/card_border_dark</color>
+    <color name="divider_color">@color/md_dark_outline</color>
+</resources>

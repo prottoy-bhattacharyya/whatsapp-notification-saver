@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Shield icon representing data protection / archiving -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,24 L30,36 L30,52 C30,66.4 39.2,79.6 54,84 C68.8,79.6 78,66.4 78,52 L78,36 Z" />
+    <path
+        android:fillColor="#1B5E20"
+        android:pathData="M54,28 L34,38 L34,52 C34,64.4 42,75.6 54,80 C66,75.6 74,64.4 74,52 L74,38 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M47,52 L51,56 L61,46 L59,44 L51,52 L49,50 Z" />
+</vector>

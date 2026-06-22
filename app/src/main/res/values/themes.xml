@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.NotificationSave" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/md_light_primary</item>
+        <item name="colorOnPrimary">@color/md_light_onPrimary</item>
+        <item name="colorPrimaryContainer">@color/md_light_primaryContainer</item>
+        <item name="colorOnPrimaryContainer">@color/md_light_onPrimaryContainer</item>
+        <item name="colorSecondary">@color/md_light_secondary</item>
+        <item name="colorSurface">@color/md_light_surface</item>
+        <item name="colorOnSurface">@color/md_light_onSurface</item>
+        <item name="colorSurfaceVariant">@color/md_light_surfaceVariant</item>
+        <item name="colorOnSurfaceVariant">@color/md_light_onSurfaceVariant</item>
+        <item name="android:colorBackground">@color/md_light_surface</item>
+        <item name="android:statusBarColor">@color/md_light_primary</item>
+    </style>
+</resources>
