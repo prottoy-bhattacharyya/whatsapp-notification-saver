@@ -20,6 +20,7 @@ If someone sends you a WhatsApp message and then deletes it using **"Delete for 
 
 ### <span style="color:#075E54">No WhatsApp Access Required</span>
 
+> [!IMPORTANT]
 > **<span style="color:#DC3545">Notification Save does NOT access</span> your WhatsApp account, chat history, or any WhatsApp data whatsoever.**
 
 It works entirely through **<span style="color:#25D366">Android's built-in Notification Listener</span>** — the same system feature that powers your phone's Do Not Disturb settings and notification controls.
@@ -46,7 +47,7 @@ A **<span style="color:#128C7E">foreground service</span>** runs in the backgrou
 Full **<span style="color:#128C7E">dark theme</span>** support for comfortable reading at night.
 
 ---
-
+> [!WARNING]
 > ## <span style="color:#DC3545">Important: Locked Chats</span>
 >
 > **<span style="color:#DC3545">This is a known limitation — please read before using the app.</span>**
@@ -94,7 +95,7 @@ WhatsApp Notification → Android System → Notification Listener → Notificat
 
 ## Getting Started
 
-1. Install the app from the Google Play Store or build from source.
+1. Install the app
 2. Open the app and tap **<span style="color:#25D366">Grant Notification Access</span>**.
 3. Enable notification access for **<span style="color:#075E54">Notification Save</span>** in system settings.
 4. Messages will start appearing in the app **<span style="color:#25D366">as they arrive</span>**.
